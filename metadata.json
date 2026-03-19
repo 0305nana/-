@@ -1,0 +1,7 @@
+{
+  "name": "文脉苏大：正气修行录",
+  "description": "基于苏大校园地图的互动叙事RPG，玩家通过探索地标、对话历史名人，感悟‘养天地正气’的校训精髓。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
